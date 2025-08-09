@@ -1,0 +1,28 @@
+
+																		      <div id="content" class="p-4 p-md-5 pt-5">
+																		        <table cellpadding=30 cellspacing=30 width=100%>
+																				<tr height=150>
+																					<td width=900 bgcolor="white">
+																						Available Leave Types
+																					</td>
+																					<td width=900 bgcolor="white">
+																						Registered Employees
+																					</td>
+																					<td width=900 bgcolor="white">
+																						Available Departments
+																					</td>
+																				</tr>
+																				<tr height=150>
+																					<td width=900 bgcolor="white">
+																						Pending Application
+																						<i class="fa fa-spinner" aria-hidden="true"></i>
+																					</td>
+																					<td width=900 bgcolor="white">
+																						Declined Application
+																					</td>
+																					<td width=900 bgcolor="white">
+																						Approved Application
+																					</td>
+																				</tr>
+																			</table>
+																		      </div>
